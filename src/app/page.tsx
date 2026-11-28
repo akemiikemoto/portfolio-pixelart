@@ -65,6 +65,17 @@ const PROJECTS: ProjectSection[] = [
       { src: "/HelloRun/menu.png", label: "Interface & Cenário" },
     ],
   },
+  {
+    id: "estudos",
+    title: "Estudos, Ícones & Conceitos Visuais",
+    badge: "Pixel Art • UI & Props",
+    description:
+      "Explorações de estilo, ícones de interface, objetos de cenário e estudos de direção de arte.",
+    images: [
+      { src: "/Extras/icone-1.png", label: "Ícones de Interface" },
+      { src: "/Extras/estudo-topdown.png", label: "Estudo Top-Down" },
+    ],
+  },
 ];
 
 export default function PortfolioPage() {
