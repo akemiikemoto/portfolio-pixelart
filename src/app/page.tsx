@@ -39,8 +39,8 @@ const PROJECTS: ProjectSection[] = [
     itchUrl: "https://calderaro.itch.io/quito",
     images: [
       // Troque pelos nomes exatos dos arquivos em public/Bicudinho/ (ou public/Quito/)
-      { src: "/Bicudinho/bicudinho_idle.gif", label: "Bicudinho — Idle" },
-      { src: "/Bicudinho/bicudinho_dash.gif", label: "Bicudinho — Dash" },
+      { src: "/public/Quito/bicudinho_idle.gif", label: "Bicudinho — Idle" },
+      { src: "/public/Quito/bicudinho_happy.gif", label: "Bicudinho — Happy" },
     ],
   },
   {
